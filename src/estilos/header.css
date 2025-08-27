@@ -1,0 +1,162 @@
+.header {
+  width: 96.18%;
+  padding: 20px;
+  background-color: #e7e7e7;
+  color: #000;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.4);
+  border-bottom: 2px solid #000000;
+  position: fixed;
+  top: 0;
+  z-index: 2;
+}
+
+.header-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+}
+
+.header img {
+  width: 350px;
+  height: auto;
+}
+
+nav {
+  display: flex;
+  align-items: center;
+}
+
+nav a {
+  font-size: 28px;
+  color: #4F2C1D;
+  text-decoration: none;
+  margin: 0 5px;
+  transition: color 0.3s ease;
+  font-family: 'Times New Roman', Times, serif;
+}
+
+nav a:hover {
+  color: #3a180a;
+}
+
+nav a::after {
+  content: '/';
+  margin-left: 9px;
+}
+
+nav a:last-child::after {
+  content: '';
+}
+
+.social-buttons {
+  display: flex;
+}
+
+.social-button {
+  background: none;
+  border: none;
+  color: #000;
+  cursor: pointer;
+  font-size: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0px 20px;
+  border-radius: 5px;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.facebook:hover { color: #3b5998; }
+.instagram:hover { color: #e4405f; }
+.twitter:hover { color: #1da1f2; }
+.tiktok:hover { color: #000000; }
+.youtube:hover { color: #ff0000; }
+.spotify:hover { color: #1db954; }
+
+.menu-toggle {
+  display: none;
+  font-size: 30px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  align-self: center;
+  margin-left: auto;
+}
+
+.nav-menu {
+  display: flex;
+  align-items: center;
+}
+
+@media (max-width: 1164px) {
+  .header {
+    width: 100%;
+    padding: 10px;
+  }
+
+  .menu-toggle {
+    display: block;
+    margin: 0;
+  }
+
+  .nav-menu {
+    display: none;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    background-color: #e7e7e7;
+    order: 2;
+  }
+
+  .nav-menu.open {
+    display: flex;
+  }
+
+  .social-buttons {
+    display: none;
+  }
+
+  .social-buttons.open {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    background-color: #e7e7e7;
+  }
+
+  .header-content {
+    flex-direction: column;
+  }
+
+  .header img {
+    width: 200px;
+    margin-bottom: 10px;
+    order: 1;
+  }
+
+  .header-content.menu-open img {
+    display: none;
+  }
+
+  nav {
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 10px;
+  }
+
+  nav a {
+    font-size: 22px;
+    margin: 5px 0;
+  }
+
+  .social-button {
+    font-size: 18px;
+    padding: 10px 15px;
+    margin-bottom: 5px;
+  }
+}

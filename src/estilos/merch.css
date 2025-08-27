@@ -1,0 +1,159 @@
+.merch-container {
+  text-align: center;
+  padding: 20px;
+  background-color: #e7e7e7;
+}
+
+.logomerch {
+  width: 550px;
+  margin-bottom: 30px;
+  padding: 0px 0px 0px 0px;
+}
+
+.logomerch2 {
+  width: 650px;
+  margin-bottom: 30px;
+  padding: 100px 0px 0px 0px;
+}
+
+.productos-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+.merchcoleccion {
+  border: 4px solid #ddd;
+  border-radius: 8px;
+  background-color: #c3c3c3;
+  padding: 15px;
+  max-width: 300px;
+  text-align: center;
+  box-shadow: 0 0 10px rgba(0,0,0,0.5);
+}
+
+.product-image-wrapper {
+  position: relative;
+  width: 100%;
+  height: auto;
+  margin-bottom: 10px;
+}
+
+.productoimagen,
+.productoimagen-hover {
+  width: 100%;
+  border-radius: 8px;
+  transition: opacity 0.1s ease;
+}
+
+.productoimagen-hover {
+  opacity: 0;
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 1;
+}
+
+.product-image-wrapper:hover .productoimagen {
+  opacity: 0;
+}
+
+.product-image-wrapper:hover .productoimagen-hover {
+  opacity: 1;
+}
+
+.productonombre {
+  font-family: 'Georgia', serif;
+  color: #333;
+  margin: 10px 0;
+}
+
+.productoprecio {
+  font-weight: bold;
+  color: #333;
+  font-size: 20px;
+  margin: 10px 0;
+}
+
+.productocomprar {
+  display: inline-block;
+  padding: 10px 20px;
+  background-color: #333;
+  color: #fff;
+  font-size: 18px;
+  border: none;
+  border-radius: 4px;
+  text-decoration: none;
+  font-family: 'Georgia', serif;
+  transition: background-color 0.3s ease;
+}
+
+.productocomprar:hover {
+  background-color: #555;
+}
+
+.ver-mas-button, .ver-menos-button {
+  margin: 30px 5px 0px 17px;
+  font-family: 'Courier New', Courier, monospace; 
+  border-radius: 20px;
+  border: 2px solid #000000;
+  color: #ffffff;
+  background-color: #333;
+  padding: 10px;
+  font-size: 22px;
+}
+
+.ver-mas-button:hover, .ver-menos-button:hover {
+  background-color: #555;
+}
+
+.imagenestitulomerch{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+@media (max-width: 1164px) {
+  .merch-container {
+    padding: 15px; 
+  }
+
+  .logomerch {
+    width: 550px;
+  }
+
+  .productos-container {
+    gap: 15px; 
+  }
+
+  .merchcoleccion {
+    max-width: 280px; 
+    padding: 10px;
+  }
+
+  .productonombre {
+    font-size: 18px;
+  }
+
+  .productoprecio {
+    font-size: 18px; 
+  }
+
+  .productocomprar {
+    font-size: 16px; 
+    padding: 8px 16px;
+  }
+
+  .ver-mas-button, .ver-menos-button {
+    font-size: 20px; 
+    padding: 8px 16px;
+  }
+}
+
+@media (max-width: 600px) {
+  .logomerch {
+    width: 100%;
+  }
+}
